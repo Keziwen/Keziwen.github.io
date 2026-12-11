@@ -131,6 +131,8 @@ PCT/CN2020/137655.
 [1] Dong Liang, Qingyong Zhu, Zhuoxu Cui, **Ziwen Ke**, Zhilang Qiu, Xin Liu, Hairong Zheng. Image reconstruction methods and devices, electronic equipment and machine-readable storage media. CN202011440541.8.
 
 ## Honors/Awards
+[25] "Top 10 Breakthroughs"[Link](https://physicsworld.com/a/revealed-the-physics-world-top-10-breakthroughs-of-the-year-for-2026/), 2026, Physics World.
+
 [24] "Reviewer Certificate", 2025, npj Imaging.
 
 [23] "Reviewer Certificate", 2025, Discover Applied Sciences.
